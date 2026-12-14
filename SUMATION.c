@@ -1,6 +1,7 @@
 #include <stdio.h>
 
-int main() {
+int main()
+{
     int n;
     int i = 1;
     int sum = 0;
@@ -8,7 +9,8 @@ int main() {
     printf("ENTER THE N: ");
     scanf("%d", &n);
 
-    do {
+    do
+    {
         sum = sum + i;
         i++;
     } while (i <= n);
@@ -16,4 +18,4 @@ int main() {
     printf("Sum = %d\n", sum);
 
     return 0;
-} 
+}

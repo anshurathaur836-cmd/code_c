@@ -1,19 +1,20 @@
-#include<stdio.h>
+#include <stdio.h>
 void printHello();
 void printgoodboy();
 
-int main(){
+int main()
+{
     printHello();
     printgoodboy();
     return 0;
 }
-void printHello(){
+void printHello()
+{
     printf("hello:\n ");
-}    
-void printgoodboy(){
-    printf("goodboy:\n");
-  
-    return ;
 }
-    
-    
+void printgoodboy()
+{
+    printf("goodboy:\n");
+
+    return;
+}
